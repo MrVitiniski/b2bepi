@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo | B2B EPI</title>
+  <meta name="description" content="Catálogo de EPI e ferramentas com preço para empresas." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+  <header class="header">
+    <div class="container topbar">
+      <a href="index.html" class="logo" aria-label="Voltar para a página inicial">
+        <img src="img/b2b.png" alt="B2B EPI" />
+      </a>
+
+      <form class="search" id="buscaForm" role="search" aria-label="Buscar produto">
+        <label for="buscaInput" class="sr-only">Buscar produto</label>
+        <input type="search" id="buscaInput" placeholder="Buscar produto..." />
+        <button type="submit">Buscar</button>
+      </form>
+
+      <a class="whats" target="_blank" rel="noopener noreferrer"
+         href="https://wa.me/5548991998998?text=Olá!%20Quero%20atendimento.">
+        <i class="fa-brands fa-whatsapp"></i> (48) 99199-8998
+      </a>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="catalog-header">
+      <h1 id="tituloCatalogo">Catálogo</h1>
+
+      <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+        <button id="openCartBtn" class="btn ghost" type="button" aria-label="Abrir carrinho">
+          <i class="fa-solid fa-cart-shopping"></i>
+          Carrinho (<span id="cartCount">0</span>)
+        </button>
+        <a class="btn ghost" href="index.html">← Voltar</a>
+      </div>
+    </div>
+
+    <p id="subtituloCatalogo" class="muted"></p>
+    <div id="gridProdutos" class="product-grid"></div>
+  </main>
+
+  <!-- Carrinho lateral -->
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true" aria-label="Carrinho de compras">
+    <div class="cart-header">
+      <h2>Seu carrinho</h2>
+      <button id="closeCartBtn" class="btn ghost" type="button">Fechar</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="cart-footer">
+  <p><strong>Total: R$ <span id="cartTotal">0,00</span></strong></p>
+
+  <div class="checkout-fields">
+    <label for="empresaInput">Nome da empresa</label>
+    <input id="empresaInput" type="text" placeholder="Ex.: Metalúrgica Silva LTDA" />
+
+    <label for="cnpjInput">CNPJ da empresa</label>
+    <input id="cnpjInput" type="text" placeholder="Ex.: 12.345.678/0001-90" />
+
+    <label for="responsavelInput">Responsável pela compra</label>
+    <input id="responsavelInput" type="text" placeholder="Ex.: João Pereira" />
+  </div>
+
+  <div style="display:flex; gap:8px; flex-wrap:wrap;">
+    <button id="clearCartBtn" class="btn ghost" type="button">Limpar</button>
+    <button id="checkoutBtn" class="btn primary" type="button">
+      Finalizar no WhatsApp
+    </button>
+  </div>
+</div>
+  </aside>
+
+  <!-- Fundo escuro ao abrir carrinho -->
+  <div id="cartBackdrop" class="cart-backdrop" aria-hidden="true"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> B2B EPI — Todos os direitos reservados</p>
+    </div>
+  </footer>
+<div id="produtoModal" class="modal" aria-hidden="true">
+  <div class="modal-box">
+    <button id="modalClose" class="modal-close" type="button" aria-label="Fechar">×</button>
+    <img id="modalImg" src="" alt="" />
+    <h3 id="modalNome"></h3>
+    <p id="modalDesc"></p>
+    <p id="modalPreco" class="price"></p>
+  </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>

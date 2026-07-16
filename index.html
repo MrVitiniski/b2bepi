@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B2B EPI | EPI e Ferramentas em Criciúma e Região</title>
+  <meta name="description" content="B2B EPI: equipamentos de proteção individual e ferramentas com preço competitivo para empresas em Criciúma e região." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+  <header class="header">
+    <div class="container topbar">
+      <a href="index.html" class="logo" aria-label="B2B EPI - Página inicial">
+        <img src="img/b2b.png" alt="B2B EPI" />
+      </a>
+
+      <form class="search" action="produtos.html" method="get" role="search">
+        <input type="search" name="busca" placeholder="Busque por luva, bota, trena..." />
+        <button type="submit">Buscar</button>
+      </form>
+
+      <a class="whats" target="_blank" rel="noopener"
+         href="https://wa.me/5548991998998?text=Olá!%20Quero%20fazer%20um%20orçamento.">
+        <i class="fa-brands fa-whatsapp"></i> (48) 99199-8998
+      </a>
+
+      <a class="top-cart" href="produtos.html#carrinho" aria-label="Abrir carrinho">
+  <i class="fa-solid fa-cart-shopping"></i>
+</a>
+
+     <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-controls="sideMenu" aria-expanded="false">
+  <i class="fa-solid fa-bars"></i>
+</button>
+
+<div class="menu-backdrop" id="menuBackdrop"></div>
+
+<aside class="side-menu" id="sideMenu" aria-hidden="true">
+  <div class="side-menu-header">
+    <strong>Departamentos</strong>
+    <button class="side-close" id="sideClose" aria-label="Fechar menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+  </div>
+
+  <nav class="side-links">
+    <a href="index.html">Início</a>
+    <a href="produtos.html?cat=cabeca">EPI • Cabeça</a>
+    <a href="produtos.html?cat=facial">EPI • Facial</a>
+    <a href="produtos.html?cat=olhos">EPI • Olhos</a>
+    <a href="produtos.html?cat=auditiva">EPI • Auditiva</a>
+    <a href="produtos.html?cat=maos">EPI • Mãos</a>
+    <a href="produtos.html?cat=pes">EPI • Pés</a>
+    <a href="produtos.html?cat=vestimenta">EPI • Vestimenta</a>
+    <a href="produtos.html?cat=altura">EPI • Altura</a>
+    <a href="produtos.html?cat=ferramentas">Ferramentas</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+  </header>
+
+  <main>
+    <!-- Faixa de credibilidade -->
+    <section class="benefits">
+      <div class="container benefits-grid">
+        <div><i class="fa-solid fa-users"></i>+50  mil clientes atendidos</div>
+        <div><i class="fa-solid fa-award"></i> Produtos com CA e qualidade</div>
+        <div><i class="fa-solid fa-truck-fast"></i> Entrega rápida em Criciúma e região</div>
+      </div>
+    </section>
+
+    <!-- Banner FULL WIDTH -->
+    <section class="hero-full" aria-label="Banner principal">
+      <div class="hero-track" id="heroTrack">
+        <a href="produtos.html?cat=pes" class="hero-slide active">
+  <picture>
+    <source media="(max-width: 768px)" srcset="img/banners/banner1-mobile.png" />
+    <img src="img/banners/banner1.png" alt="Linha de calçados e botas de segurança com oferta" />
+  </picture>
+</a>
+        <a href="produtos.html?cat=pes" class="hero-slide active">
+  <picture>
+    <source media="(max-width: 768px)" srcset="img/banners/banner1-mobile.png" />
+    <img src="img/banners/banner1.png" alt="Linha de calçados e botas de segurança com oferta" />
+  </picture>
+</a>
+        <a href="produtos.html?cat=pes" class="hero-slide active">
+  <picture>
+    <source media="(max-width: 768px)" srcset="img/banners/banner1-mobile.png" />
+    <img src="img/banners/banner1.png" alt="Linha de calçados e botas de segurança com oferta" />
+  </picture>
+</a>
+      </div>
+
+      <button class="hero-nav prev" id="heroPrev" aria-label="Banner anterior">❮</button>
+      <button class="hero-nav next" id="heroNext" aria-label="Próximo banner">❯</button>
+
+      <div class="hero-dots" id="heroDots"></div>
+    </section>
+
+   <section class="container section">
+  <h2>Categorias principais</h2>
+
+  <div class="cat-bubbles">
+    <a class="cat-bubble" href="produtos.html?cat=cabeca">
+      <span class="cat-circle">
+        <img src="img/categorias/cabeca.png" alt="Proteção para cabeça" />
+      </span>
+      <h3>Proteção para cabeça</h3>
+      <p>Capacetes e acessórios</p>
+    </a>
+
+    <a class="cat-bubble" href="produtos.html?cat=facial">
+      <span class="cat-circle">
+        <img src="img/categorias/facial.png" alt="Proteção facial" />
+      </span>
+      <h3>Proteção facial</h3>
+      <p>Máscaras e respiradores</p>
+    </a>
+
+    <a class="cat-bubble" href="produtos.html?cat=olhos">
+      <span class="cat-circle">
+        <img src="img/categorias/olhos.png" alt="Proteção para os olhos" />
+      </span>
+      <h3>Proteção para os olhos</h3>
+      <p>Óculos e proteção visual</p>
+    </a>
+
+    <a class="cat-bubble" href="produtos.html?cat=auditiva">
+      <span class="cat-circle">
+        <img src="img/categorias/auditiva.png" alt="Proteção auditiva" />
+      </span>
+      <h3>Proteção auditiva</h3>
+      <p>Plugs e abafadores</p>
+    </a>
+
+    <a class="cat-bubble" href="produtos.html?cat=maos">
+      <span class="cat-circle">
+        <img src="img/categorias/maos.png" alt="Proteção para as mãos" />
+      </span>
+      <h3>Proteção para as mãos</h3>
+      <p>Luvas para diversos riscos</p>
+    </a>
+
+    <a class="cat-bubble" href="produtos.html?cat=pes">
+      <span class="cat-circle">
+        <img src="img/categorias/pes.png" alt="Proteção para os pés" />
+      </span>
+      <h3>Proteção para os pés</h3>
+      <p>Botinas e botas de segurança</p>
+    </a>
+
+    <a class="cat-bubble" href="produtos.html?cat=vestimenta">
+      <span class="cat-circle">
+        <img src="img/categorias/vestimenta.png" alt="Vestimenta" />
+      </span>
+      <h3>Vestimenta</h3>
+      <p>Coletes refletivos e jalecos</p>
+    </a>
+
+    <a class="cat-bubble" href="produtos.html?cat=ferramentas">
+      <span class="cat-circle">
+        <img src="img/categorias/ferramentas.png" alt="Ferramentas" />
+      </span>
+      <h3>Ferramentas</h3>
+      <p>Brocas, discos, trenas e mais</p>
+    </a>
+  </div>
+</section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> B2B EPI — Todos os direitos reservados | CNPJ 67.989.633/0001-45</p>
+    </div>
+  </footer>
+
+  <a class="floating-whats" target="_blank" rel="noopener"
+     href="https://wa.me/5548991998998?text=Olá!%20Preciso%20de%20orçamento.">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <a href="produtos.html#carrinho" class="floating-cart" aria-label="Abrir carrinho">
+  <i class="fa-solid fa-cart-shopping"></i>
+  <span id="cartCountHome" class="cart-count">0</span>
+</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
